@@ -1,0 +1,36 @@
+body{
+    height: 100vh;
+    background-color: aliceblue;
+    display: flex;
+}
+.divun{
+    width: 30%;
+    height: 40%;
+    border: 1px solid black;
+}
+.divdeux{
+    width: 30%;
+    height: 40%;
+    border: 1px solid black;
+}
+.divtrois{
+    width: 30%;
+    height: 40%;
+    border: 1px solid black;
+}
+.divquatre{
+    width: 30%;
+    height: 40%;
+    border: 1px solid black;
+}
+.divcinq{
+    width: 30%;
+    height: 40%;
+    border: 1px solid black;
+}
+
+@media screen and (max-width: 600px) {
+        body{
+            flex-direction: column;
+        }
+}
